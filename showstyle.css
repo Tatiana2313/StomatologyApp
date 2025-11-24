@@ -1,0 +1,54 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(45deg, #f3f4f6 0%, #ddd6fe 100%);
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.table thead th {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-bottom: none;
+}
+
+.table tbody td {
+    padding: 12px 20px;
+    border-color: #dee2e6;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
+}
+
+.no-results {
+    width: 600px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: red;
+    padding: 40px 0;
+}
